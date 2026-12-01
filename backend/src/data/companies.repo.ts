@@ -39,7 +39,7 @@ const SEED: ReadonlyArray<Omit<CompanyRecord, "id" | "createdAt" | "updatedAt">>
       "Sitio corporativo de una empresa de ciberseguridad: servicios de prevención, protección y respuesta a incidentes, capacitaciones y su propio Cyber Challenge.",
     summaryEn:
       "Corporate site for a cybersecurity company: prevention, protection and incident-response services, training and its own Cyber Challenge.",
-    url: "https://web-iota-two-64.vercel.app/",
+    url: "https://endpointsecurity.com.ar/",
     comingSoon: false,
     order: 2,
   },
