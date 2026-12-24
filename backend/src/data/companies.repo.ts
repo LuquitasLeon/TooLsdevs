@@ -49,10 +49,11 @@ const SEED: ReadonlyArray<Omit<CompanyRecord, "id" | "createdAt" | "updatedAt">>
     categoryEs: "Medios / Noticias",
     categoryEn: "Media / News",
     summaryEs:
-      "Portal estilo revista para informar al tucumano: noticias, notas y actualidad local con una experiencia de lectura ágil. En desarrollo.",
+      "Portal estilo revista para informar al tucumano: noticias, notas y actualidad local con una experiencia de lectura ágil.",
     summaryEn:
-      "A magazine-style portal to inform the people of Tucumán: news, articles and local current affairs with a fast reading experience. In development.",
-    comingSoon: true,
+      "A magazine-style portal to inform the people of Tucumán: news, articles and local current affairs with a fast reading experience.",
+    url: "https://www.laposta381.com.ar/",
+    comingSoon: false,
     order: 3,
   },
 ];
