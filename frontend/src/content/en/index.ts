@@ -157,6 +157,77 @@ export const en: SiteContent = {
       badge: "Featured system",
       cta: { label: "I want ToolsShop for my business", href: routes.contact },
     },
+    qupo: {
+      eyebrow: "Our own product",
+      name: "QuPo",
+      tagline: "Reward the customers who come back",
+      description:
+        "QuPo is a loyalty system: every time a customer comes back to buy or get a service at your shop, they earn stamps or points. Once they have enough, they trade them for the rewards you chose: a discount, a free service, a gift. It's the classic paper punch card, but on the phone and with everything on record. Built for nail salons, barbershops, hair salons and neighborhood shops.",
+      badge: "New",
+      cta: { label: "Discover QuPo", href: "https://qupo.com.ar" },
+      secondaryCta: { label: "I want QuPo for my business", href: routes.contact },
+      steps: [
+        "The customer scans your shop's QR code and signs up",
+        "Every time they come back, they earn stamps or points",
+        "Once they have enough, they redeem the reward you chose",
+      ],
+      slides: [
+        {
+          image: "/qupo/01-que-es-qupo.webp",
+          title: "The punch card, now on the phone",
+          description:
+            "This is the QuPo website. People find the shops that use it here and see what each one offers. The idea is simple: whoever comes back to your shop gets something. That gives them a real reason to choose you over the place across the street.",
+        },
+        {
+          image: "/qupo/02-sumate-con-qr.webp",
+          title: "Customers join with a QR code",
+          description:
+            "Put the QR code on the counter, print it or send it on WhatsApp. The customer scans it with their phone camera, creates an account in a minute and is signed up to your shop. They don't have to download any app, and you don't have to enter anything by hand.",
+        },
+        {
+          image: "/qupo/03-tarjeta-en-el-celular.webp",
+          title: "Their card, always in their pocket",
+          description:
+            "Customers open their card on their phone and see how many stamps and points they have, which rewards they can already claim and how close they are to the next one. Seeing they're almost there makes them want to come back and finish it. And no more paper cards that get lost or forgotten in a drawer.",
+        },
+        {
+          image: "/qupo/04-cada-visita-suma.webp",
+          title: "Every visit counts",
+          description:
+            "When the customer comes in, whoever is at the counter finds their record or scans their QR code and picks the service. Stamps or points are added automatically. If they already have enough for a reward, a \u201cRedeem\u201d button shows up and you hand it over right away, with no math or slips of paper.",
+        },
+        {
+          image: "/qupo/05-premios.webp",
+          title: "You choose the rewards",
+          description:
+            "You set the rules, for example: 6 visits = 20% off, or 150 points = a free pedicure. Use stamps, points or both. You can also give something on their birthday or reward whoever brings a friend. Pick rewards that work for you and that make customers want to come back.",
+        },
+        {
+          image: "/qupo/06-clientes.webp",
+          title: "Get to know your customers",
+          description:
+            "Everyone who joins is saved with their name and phone number, and you find them in seconds. You can see whether they signed up on their own with the QR code or you added them. It's your own customer list, the one that used to live in your memory or a notebook.",
+        },
+        {
+          image: "/qupo/07-resumen.webp",
+          title: "See whether it's working",
+          description:
+            "See how many visits you had, how many different customers came, how many cards were completed and how many rewards you gave out, for the dates you choose. That way you know with real numbers, not by gut feeling, whether the rewards are bringing people back.",
+        },
+        {
+          image: "/qupo/08-finanzas.webp",
+          title: "What comes in and what goes out",
+          description:
+            "Every time you charge for a service, it's recorded whether they paid in cash, by transfer or by card. You also add expenses like rent or supplies, and QuPo shows you how much profit you made in the period.",
+        },
+        {
+          image: "/qupo/09-directorio.webp",
+          title: "More people discover your shop",
+          description:
+            "Your business shows up in the QuPo directory with its description, address and the rewards it offers. Someone looking for a nail salon or barbershop nearby finds you, and already knows what perks they get if they become a customer.",
+        },
+      ],
+    },
   },
 
   stack: {

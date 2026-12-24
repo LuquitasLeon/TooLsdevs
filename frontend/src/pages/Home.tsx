@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router";
 import Hero from "@/components/sections/Hero";
 import About from "@/components/sections/About";
+import FeaturedProduct from "@/components/sections/FeaturedProduct";
 import HomeTeaser from "@/components/sections/HomeTeaser";
 import WhyUsSummary from "@/components/sections/WhyUsSummary";
 import Philosophy from "@/components/sections/Philosophy";
@@ -40,6 +41,9 @@ export default function Home() {
     <PageTransition>
       <Hero />
       <About />
+
+      {/* QuPo, nuestro producto de fidelización: lo promocionamos en la portada. */}
+      <FeaturedProduct id="qupo" product={projects.qupo} slides={projects.qupo.slides} intervalMs={12000} />
 
       <section className="relative py-section sm:py-section-lg">
         <Divider />

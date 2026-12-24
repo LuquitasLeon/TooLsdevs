@@ -150,6 +150,77 @@ export const es: SiteContent = {
       badge: "Sistema destacado",
       cta: { label: "Quiero ToolsShop para mi empresa", href: routes.contact },
     },
+    qupo: {
+      eyebrow: "Producto propio",
+      name: "QuPo",
+      tagline: "Premiá a los clientes que vuelven",
+      description:
+        "QuPo es un sistema de fidelización: cada vez que un cliente vuelve a comprar o a atenderse en tu local, suma sellos o puntos. Cuando junta los necesarios, los cambia por los premios que vos elegiste: un descuento, un servicio gratis, un regalo. Es la tarjetita de cartón de toda la vida, pero en el celular y con todo anotado. Pensado para manicurías, barberías, peluquerías y comercios de barrio.",
+      badge: "Nuevo",
+      cta: { label: "Conocé QuPo", href: "https://qupo.com.ar" },
+      secondaryCta: { label: "Quiero QuPo para mi negocio", href: routes.contact },
+      steps: [
+        "El cliente escanea el QR de tu local y queda anotado",
+        "Cada vez que vuelve, suma sellos o puntos",
+        "Cuando junta lo necesario, canjea el premio que vos elegiste",
+      ],
+      slides: [
+        {
+          image: "/qupo/01-que-es-qupo.webp",
+          title: "La tarjetita de sellos, pero en el celular",
+          description:
+            "Esta es la página de QuPo. Acá la gente encuentra los locales adheridos y ve qué beneficios da cada uno. La idea es simple: el que vuelve a tu local gana algo. Así le das un motivo concreto para elegirte a vos y no al de enfrente.",
+        },
+        {
+          image: "/qupo/02-sumate-con-qr.webp",
+          title: "Tus clientes se suman con un QR",
+          description:
+            "Ponés el QR en el mostrador, lo imprimís o lo mandás por WhatsApp. El cliente lo escanea con la cámara del celular, se crea la cuenta en un minuto y ya queda anotado en tu local. No tiene que bajarse ninguna aplicación, y vos no tenés que cargar nada a mano.",
+        },
+        {
+          image: "/qupo/03-tarjeta-en-el-celular.webp",
+          title: "Su tarjeta, siempre en el bolsillo",
+          description:
+            "El cliente abre su tarjeta en el celular y ve cuántos sellos y puntos lleva, qué premios ya puede pedir y cuánto le falta para el próximo. Ver que le falta poco lo entusiasma a volver para completarla. Y se acabaron las tarjetas de cartón que se pierden o quedan olvidadas en un cajón.",
+        },
+        {
+          image: "/qupo/04-cada-visita-suma.webp",
+          title: "Cada vez que vuelve, suma",
+          description:
+            "Cuando el cliente viene, el que atiende busca su ficha o escanea su QR y marca el servicio que se hizo. Los sellos o puntos se suman solos. Si ya le alcanza para un premio, aparece el botón «Canjear» y se lo das en el momento, sin cuentas ni papelitos.",
+        },
+        {
+          image: "/qupo/05-premios.webp",
+          title: "Los premios los elegís vos",
+          description:
+            "Vos ponés las reglas, por ejemplo: 6 visitas = 20 % de descuento, o 150 puntos = una pedicura gratis. Podés usar sellos, puntos o las dos cosas. También podés regalar algo por el cumpleaños o premiar al que te trae un amigo. Elegí premios que te convengan y que al cliente le den ganas de volver.",
+        },
+        {
+          image: "/qupo/06-clientes.webp",
+          title: "Conocé a tus clientes",
+          description:
+            "Cada persona que se suma queda guardada con su nombre y su teléfono, y la encontrás en segundos. Se ve si se anotó sola con el QR o si la cargaste vos. Es tu propia lista de clientes, esa que antes quedaba en la memoria o en un cuaderno.",
+        },
+        {
+          image: "/qupo/07-resumen.webp",
+          title: "Sabé si te está funcionando",
+          description:
+            "Ves cuántas visitas tuviste, cuántos clientes distintos vinieron, cuántas tarjetas se completaron y cuántos premios entregaste, en las fechas que elijas. Así sabés con números, y no a ojo, si los premios te están trayendo a la gente de vuelta.",
+        },
+        {
+          image: "/qupo/08-finanzas.webp",
+          title: "Lo que entra y lo que sale",
+          description:
+            "Cada vez que cobrás un servicio queda anotado si te pagaron en efectivo, por transferencia o con tarjeta. Cargás también los gastos, como el alquiler o los insumos, y QuPo te muestra cuánto te quedó de ganancia en el período.",
+        },
+        {
+          image: "/qupo/09-directorio.webp",
+          title: "Más gente conoce tu local",
+          description:
+            "Tu negocio aparece en el directorio de QuPo con su descripción, su dirección y los premios que ofrece. Alguien que busca una manicuría o una barbería cerca te encuentra, y ya sabe qué beneficios tiene si se hace cliente.",
+        },
+      ],
+    },
   },
 
   stack: {

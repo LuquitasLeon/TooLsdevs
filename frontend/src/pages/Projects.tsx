@@ -26,6 +26,7 @@ export default function Projects() {
 
       {/* El producto propio primero: es lo que queremos que resalte. */}
       <FeaturedProduct product={projects.featured} slides={slides} />
+      <FeaturedProduct id="qupo" product={projects.qupo} slides={projects.qupo.slides} intervalMs={12000} />
 
       {/* Los clientes: cinta de logos y después las tarjetas con el detalle. */}
       <ClientsMarquee models={clients} eyebrow={projects.clientsEyebrow} />

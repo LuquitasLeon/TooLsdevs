@@ -139,6 +139,18 @@ export interface FeaturedProduct {
   /** Etiqueta que lo distingue como producto propio (ej. "Producto estrella"). */
   badge: string;
   cta: CallToAction;
+  /** Enlace secundario opcional, por ejemplo al sitio del producto ya online. */
+  secondaryCta?: CallToAction;
+  /** "Cómo funciona" en pocos pasos, mostrado antes del carrusel. Opcional. */
+  steps?: string[];
+}
+
+/**
+ * Un producto propio que trae sus capturas en el propio contenido, en vez de
+ * cargarlas desde el admin como las de ToolsShop.
+ */
+export interface ShowcaseProduct extends FeaturedProduct {
+  slides: ProductSlide[];
 }
 
 export interface ProjectsContent {
@@ -153,6 +165,8 @@ export interface ProjectsContent {
   visitLabel: string;
   /** El producto propio, mostrado en grande al frente de la sección. */
   featured: FeaturedProduct;
+  /** QuPo: fidelización para comercios. Se muestra en el Home y en Proyectos. */
+  qupo: ShowcaseProduct;
 }
 
 export type StackCategory = "frontend" | "backend" | "datos" | "infraestructura" | "seguridad";
